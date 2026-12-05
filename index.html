@@ -1,12 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="My personal portfolio website">
-    <title>My Portfolio</title>
+    <meta name="description" content="Personal portfolio of Wilson Vijar, a BS Information Technology student at Holy Cross of Davao College.">
+    <title>Wilson Vijar | Personal Portfolio</title>
 
-    <!-- Connect CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,9 +14,10 @@
     <!-- Navigation -->
     <header class="site-header">
         <nav class="nav container">
-            <a href="#home" class="logo">My<span>Portfolio.</span></a>
+            <a href="#home" class="logo">Wilson<span>Vijar.</span></a>
 
-            <button class="menu-toggle" id="menuToggle">
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation menu">
                 ☰
             </button>
 
@@ -26,6 +27,7 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#goals">Goals</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -36,23 +38,30 @@
         <div class="container hero-layout">
 
             <div class="hero-content">
-                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+                <p class="eyebrow">WELCOME TO MY PERSONAL PORTFOLIO</p>
 
                 <h1>Hello, I'm <span>Wilson Vijar</span></h1>
 
-                <h2>Aspiring Web Developer</h2>
+                <h2>BS Information Technology Student</h2>
 
                 <p class="hero-copy">
-                    Welcome to my personal portfolio! I am a passionate
-                    student who enjoys learning new things, exploring
-                    technology, and developing my skills in web development.
+                    I am a second-year college student who is passionate
+                    about technology, computers, and web development.
+                    I enjoy learning new skills, solving problems, and
+                    exploring how technology can make everyday life easier.
+                </p>
+
+                <p>
+                    My goal is to become a skilled IT professional
+                    and continue improving my knowledge through
+                    education, practice, and real-world experience.
                 </p>
 
                 <a href="#about" class="btn">Learn More About Me</a>
             </div>
 
             <div class="hero-photo">
-                <img src="profile.jpg" alt="My Profile Photo">
+                <img src="profile.jpg" alt="Profile photo of Wilson Vijar">
             </div>
 
         </div>
@@ -64,19 +73,58 @@
             <h2>About Me</h2>
 
             <div class="panel">
-                <h3>Who I Am?</h3>
+                <h3>Who I Am</h3>
 
                 <p>
-                    Hi! My name is Wilson Vijar. I am a college who is
-                    interested in technology, creativity, and web development.
-                    I enjoy learning new skills and challenging myself
-                    to become better every day.
+                    Hi! My name is Wilson Vijar. I am currently
+                    pursuing a Bachelor of Science in Information
+                    Technology at Holy Cross of Davao College.
+                    I am interested in computers, web development,
+                    and the different ways technology can help people.
                 </p>
 
                 <p>
-                    My goal is to improve my knowledge and gain more
-                    experience in creating websites and other digital projects.
+                    As an IT student, I enjoy learning about computer
+                    systems, programming, and website development.
+                    I believe that learning technology requires
+                    patience, creativity, and a willingness to solve
+                    problems.
                 </p>
+
+                <p>
+                    I consider myself a hardworking and curious learner.
+                    I enjoy exploring new ideas, practicing what I learn,
+                    and improving my abilities through different
+                    school activities and personal projects.
+                </p>
+
+                <p>
+                    Outside of school, I enjoy playing PC games
+                    and browsing the internet. These interests also
+                    allow me to explore technology and discover
+                    new things.
+                </p>
+            </div>
+
+            <div class="cards">
+                <div class="panel">
+                    <h3>Personal Information</h3>
+                    <p><strong>Full Name:</strong> Wilson Vijar</p>
+                    <p><strong>Course:</strong> BS Information Technology</p>
+                    <p><strong>Year Level:</strong> 2nd Year</p>
+                    <p><strong>College:</strong> Holy Cross of Davao College</p>
+                </div>
+
+                <div class="panel">
+                    <h3>Personal Interests</h3>
+                    <ul>
+                        <li>Learning about computers and technology</li>
+                        <li>Exploring website development</li>
+                        <li>Playing PC games</li>
+                        <li>Browsing the internet</li>
+                        <li>Learning new computer skills</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
@@ -86,19 +134,46 @@
         <div class="container">
             <h2>My Education</h2>
 
+            <p>
+                My educational journey has helped me develop
+                my knowledge, discipline, and interest in technology.
+                I continue to build my skills as an IT student.
+            </p>
+
             <div class="cards">
 
                 <div class="panel">
                     <h3>Senior High School</h3>
-                    <p>Holy Cross Of Babak</p>
-                    <p>Year Graduated: 2023</p>
+                    <p><strong>School:</strong> Holy Cross of Babak</p>
+                    <p><strong>Year Graduated:</strong> 2023</p>
+
+                    <p>
+                        My senior high school education helped me
+                        prepare for college and develop the basic
+                        knowledge and learning habits I use today.
+                    </p>
                 </div>
 
                 <div class="panel">
-                    <h3>College</h3>
-                    <p>Holy Cross Of Davao College</p>
-                    <p>Course: Bachelor Science Information Technology</p>
-                    <p>Currently Studying</p>
+                    <h3>College Education</h3>
+                    <p>
+                        <strong>School:</strong>
+                        Holy Cross of Davao College
+                    </p>
+
+                    <p>
+                        <strong>Degree:</strong>
+                        Bachelor of Science in Information Technology
+                    </p>
+
+                    <p><strong>Year Level:</strong> 2nd Year</p>
+                    <p><strong>Status:</strong> Currently Studying</p>
+
+                    <p>
+                        My college education allows me to develop
+                        my understanding of programming, computer
+                        systems, and information technology.
+                    </p>
                 </div>
 
             </div>
@@ -110,26 +185,67 @@
         <div class="container">
             <h2>My Skills</h2>
 
+            <p>
+                I am continuously developing my technical and
+                personal skills through school activities,
+                practice, and independent learning.
+            </p>
+
             <div class="cards">
 
                 <div class="panel">
                     <h3>HTML</h3>
-                    <p>Creating and structuring web pages.</p>
+                    <p>
+                        I use HTML to create and structure web pages.
+                        I understand how to organize content using
+                        headings, paragraphs, links, images, and sections.
+                    </p>
                 </div>
 
                 <div class="panel">
                     <h3>CSS</h3>
-                    <p>Designing and styling websites.</p>
+                    <p>
+                        I use CSS to style websites, arrange layouts,
+                        and improve the appearance of web pages.
+                        I am learning how to create responsive designs.
+                    </p>
                 </div>
 
                 <div class="panel">
                     <h3>JavaScript</h3>
-                    <p>Adding interactive features to websites.</p>
+                    <p>
+                        I am learning how JavaScript adds
+                        interactivity to websites, handles user
+                        actions, and makes web pages more functional.
+                    </p>
+                </div>
+
+                <div class="panel">
+                    <h3>Java Programming</h3>
+                    <p>
+                        I have basic knowledge of Java programming.
+                        I am developing my understanding of variables,
+                        methods, conditions, and object-oriented
+                        programming.
+                    </p>
+                </div>
+
+                <div class="panel">
+                    <h3>Computer Troubleshooting</h3>
+                    <p>
+                        I have basic knowledge of identifying
+                        computer problems and performing simple
+                        troubleshooting steps to help resolve them.
+                    </p>
                 </div>
 
                 <div class="panel">
                     <h3>Communication</h3>
-                    <p>Working and communicating with others.</p>
+                    <p>
+                        I value clear communication, teamwork,
+                        and sharing ideas with others when working
+                        on school activities and projects.
+                    </p>
                 </div>
 
             </div>
@@ -141,21 +257,97 @@
         <div class="container">
             <h2>My Projects</h2>
 
+            <p>
+                These projects represent my learning experiences
+                and my progress in developing websites and
+                information technology applications.
+            </p>
+
             <div class="cards">
 
                 <div class="panel">
-                    <h3>Personal Portfolio</h3>
+                    <h3>Personal Portfolio Website</h3>
+
                     <p>
-                        A personal website that showcases my background,
-                        skills, education, and projects.
+                        A personal website created to introduce
+                        myself and showcase my educational background,
+                        technical skills, interests, and projects.
+                    </p>
+
+                    <p>
+                        <strong>Technologies Used:</strong>
+                        HTML, CSS, and JavaScript
+                    </p>
+
+                    <p>
+                        <strong>What I Learned:</strong>
+                        Website structure, styling, navigation,
+                        and responsive design.
                     </p>
                 </div>
 
                 <div class="panel">
-                    <h3>My First Website</h3>
+                    <h3>Student Card Application</h3>
+
                     <p>
-                        A simple website created using HTML, CSS,
-                        and JavaScript.
+                        A student card application created as
+                        a school activity. It displays student
+                        information and includes an interactive
+                        button.
+                    </p>
+
+                    <p>
+                        <strong>Technologies Used:</strong>
+                        Next.js, React, JSX, and Tailwind CSS
+                    </p>
+
+                    <p>
+                        <strong>What I Learned:</strong>
+                        Components, props, state, and user
+                        interaction in a web application.
+                    </p>
+                </div>
+
+                <div class="panel">
+                    <h3>Firebase Authentication App</h3>
+
+                    <p>
+                        An Android application that allows users
+                        to register, log in, and log out using
+                        Firebase Authentication.
+                    </p>
+
+                    <p>
+                        <strong>Technologies Used:</strong>
+                        Android Studio, Java, and Firebase
+                    </p>
+
+                    <p>
+                        <strong>What I Learned:</strong>
+                        Android application development,
+                        authentication, and connecting an app
+                        to a Firebase project.
+                    </p>
+                </div>
+
+                <div class="panel">
+                    <h3>Firebase Realtime Database App</h3>
+
+                    <p>
+                        An Android application that allows users
+                        to save information to Firebase Realtime
+                        Database and display saved records in a list.
+                    </p>
+
+                    <p>
+                        <strong>Technologies Used:</strong>
+                        Android Studio, Java, and Firebase Realtime Database
+                    </p>
+
+                    <p>
+                        <strong>What I Learned:</strong>
+                        Saving, retrieving, and displaying
+                        information from an online database.
                     </p>
                 </div>
 
@@ -163,29 +355,86 @@
         </div>
     </section>
 
+    <!-- Goals Section -->
+    <section class="section" id="goals">
+        <div class="container">
+            <h2>My Goals and Aspirations</h2>
+
+            <div class="cards">
+
+                <div class="panel">
+                    <h3>Short-Term Goals</h3>
+
+                    <ul>
+                        <li>Improve my programming skills.</li>
+                        <li>Learn more about web development.</li>
+                        <li>Complete my school projects successfully.</li>
+                        <li>Gain more experience using development tools.</li>
+                        <li>Build more personal and academic projects.</li>
+                    </ul>
+                </div>
+
+                <div class="panel">
+                    <h3>Long-Term Goals</h3>
+
+                    <ul>
+                        <li>Graduate with a degree in Information Technology.</li>
+                        <li>Become a professional in the IT industry.</li>
+                        <li>Develop useful and reliable software applications.</li>
+                        <li>Continue learning new technologies.</li>
+                        <li>Use my skills to help solve real-world problems.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="panel">
+                <h3>My Personal Statement</h3>
+
+                <p>
+                    I believe that success comes from continuous
+                    learning, dedication, and hard work. As an
+                    Information Technology student, I am committed
+                    to improving my skills and preparing myself
+                    for future opportunities in the technology industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
-    <section class="section contact" id="contact">
+    <section class="section muted contact" id="contact">
         <div class="container">
             <h2>Contact Me</h2>
 
             <p>
-                Feel free to contact me through the following platforms.
+                Thank you for visiting my personal portfolio.
+                If you would like to connect with me or learn
+                more about my projects, feel free to contact me
+                through the following platforms.
             </p>
 
             <div class="panel">
-                <p>Email:
-                    <a href="mailto:your@email.com">
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:wilson.vijar@hcdc.edu.ph">
                         wilson.vijar@hcdc.edu.ph
                     </a>
                 </p>
 
-                <p>Facebook:
-                    <a href="https://www.facebook.com/wilson.vijar.5" target="_blank">
+                <p>
+                    <strong>Facebook:</strong>
+                    <a href="https://www.facebook.com/wilson.vijar.5"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Wilson Vijar
                     </a>
                 </p>
 
-                <p>Phone: 09632414385</p>
+                <p>
+                    <strong>Phone:</strong>
+                    09632414385
+                </p>
             </div>
         </div>
     </section>
@@ -193,9 +442,11 @@
     <!-- Footer -->
     <footer>
         <p>
-            &copy; <span id="year"></span> My Portfolio.
+            &copy; <span id="year"></span> Wilson Vijar.
             All Rights Reserved.
         </p>
+
+        <p>Personal Portfolio | BS Information Technology</p>
     </footer>
 
     <!-- Connect JavaScript -->
@@ -203,4 +454,3 @@
 
 </body>
 </html>
-
