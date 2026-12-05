@@ -1,23 +1,207 @@
-<section id="contact" class="section container contact">
-  <p class="eyebrow">LET'S CONNECT</p>
-  <h2>Contact Me</h2>
-  <p>Thank you for visiting my personal portfolio. Feel free to contact me using the details below.</p>
 
-  <div class="panel">
-    <h3>Contact Information</h3>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My personal portfolio website">
+    <title>My Portfolio</title>
 
-    <p>
-      <b>Email:</b>
-      <a href="mailto:wilson.vijar@hcdc.edu.ph">
-        wilson.vijar@hcdc.edu.ph
-      </a>
-    </p>
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <p>
-      <b>Phone:</b>
-      <a href="tel:09632414385">
-        09632414385
-      </a>
-    </p>
-  </div>
-</section>
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="nav container">
+            <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home / Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-layout">
+
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Your Name</span></h1>
+
+                <h2>Student | Aspiring Web Developer</h2>
+
+                <p class="hero-copy">
+                    Welcome to my personal portfolio! I am a passionate
+                    student who enjoys learning new things, exploring
+                    technology, and developing my skills in web development.
+                </p>
+
+                <a href="#about" class="btn">Learn More About Me</a>
+            </div>
+
+            <div class="hero-photo">
+                <img src="profile.jpg" alt="My Profile Photo">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+
+            <div class="panel">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    Hi! My name is Your Name. I am a student who is
+                    interested in technology, creativity, and web development.
+                    I enjoy learning new skills and challenging myself
+                    to become better every day.
+                </p>
+
+                <p>
+                    My goal is to improve my knowledge and gain more
+                    experience in creating websites and other digital projects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section muted" id="education">
+        <div class="container">
+            <h2>My Education</h2>
+
+            <div class="cards">
+
+                <div class="panel">
+                    <h3>Senior High School</h3>
+                    <p>School Name</p>
+                    <p>Year Graduated: 20XX</p>
+                </div>
+
+                <div class="panel">
+                    <h3>College</h3>
+                    <p>School Name</p>
+                    <p>Course: Your Course</p>
+                    <p>Currently Studying</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+
+            <div class="cards">
+
+                <div class="panel">
+                    <h3>HTML</h3>
+                    <p>Creating and structuring web pages.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>CSS</h3>
+                    <p>Designing and styling websites.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>JavaScript</h3>
+                    <p>Adding interactive features to websites.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>Communication</h3>
+                    <p>Working and communicating with others.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section muted" id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+
+            <div class="cards">
+
+                <div class="panel">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website that showcases my background,
+                        skills, education, and projects.
+                    </p>
+                </div>
+
+                <div class="panel">
+                    <h3>My First Website</h3>
+                    <p>
+                        A simple website created using HTML, CSS,
+                        and JavaScript.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+
+            <p>
+                Feel free to contact me through the following platforms.
+            </p>
+
+            <div class="panel">
+                <p>Email:
+                    <a href="mailto:your@email.com">
+                        your@email.com
+                    </a>
+                </p>
+
+                <p>Facebook:
+                    <a href="https://facebook.com/" target="_blank">
+                        My Facebook Profile
+                    </a>
+                </p>
+
+                <p>Phone: 09XXXXXXXXX</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; <span id="year"></span> My Portfolio.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
